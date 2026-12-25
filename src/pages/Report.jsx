@@ -3,10 +3,7 @@ const validMockInspectionIds = [
   "LM-00118",
   "LM-00119",
   "LM-00120",
-  "LM-00121",
-  "LM-00122",
-  "LM-00123",
-  "LM-00124",
+  "LM-00121", "LM-00122", "LM-00123", "LM-00124",
 ];
 
 import { useMemo } from "react";

@@ -192,28 +192,14 @@ function NewInspection() {
 
         const inspectionSession = {
           inspection_id: inspectionId,
-
           image_url: imageData,
-
           image_width: dimensions.width,
-
           image_height: dimensions.height,
-
           file_name: selectedFile.name,
-
           file_size: selectedFile.size,
-
           category,
-
           is_imported: isImported,
-
           created_at: new Date().toISOString(),
-
-          /*
-           * Useful later for identifying
-           * whether this was frontend demo
-           * or backend analysis.
-           */
           source: "frontend-demo",
         };
 
@@ -221,9 +207,7 @@ function NewInspection() {
           "current_inspection",
           JSON.stringify(inspectionSession),
         );
-
         navigate(`/inspection/${inspectionId}/processing`);
-
         return;
       }
 

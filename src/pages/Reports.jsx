@@ -115,7 +115,6 @@ function Reports() {
     if (score >= 75) {
       return "text-amber-600";
     }
-
     return "text-red-600";
   };
 
@@ -153,7 +152,6 @@ function Reports() {
           Print
         </button>
       </div>
-
       {/* =========================================
           SUMMARY CARDS
       ========================================= */}

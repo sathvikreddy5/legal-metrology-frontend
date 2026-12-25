@@ -26,12 +26,6 @@ function NewInspection() {
   const [error, setError] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  /*
-   * Keep mock mode enabled until the Python backend is ready.
-   *
-   * .env:
-   * VITE_USE_MOCK_API=true
-   */
   const useMockApi = import.meta.env.VITE_USE_MOCK_API !== "false";
 
   /*
@@ -60,7 +54,6 @@ function NewInspection() {
     if (file.size > MAX_FILE_SIZE) {
       return "Image size must be less than 10 MB.";
     }
-
     return "";
   };
 
@@ -132,12 +125,7 @@ function NewInspection() {
     }
   };
 
-  /*
-   * Convert image to data URL.
-   *
-   * Used only for frontend/demo flow.
-   * In production the backend will store the uploaded image.
-   */
+
   const fileToDataUrl = (file) => {
     return new Promise((resolve, reject) => {
       const reader = new FileReader();

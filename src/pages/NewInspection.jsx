@@ -167,15 +167,6 @@ function NewInspection() {
     });
   };
 
-  /*
-   * Start inspection.
-   *
-   * MOCK MODE:
-   *   Save temporary data and continue to demo processing.
-   *
-   * REAL MODE:
-   *   Send image to Python backend.
-   */
   const handleAnalyze = async () => {
     if (!selectedFile) {
       setError("Please upload a package image before continuing.");
@@ -191,21 +182,9 @@ function NewInspection() {
     setIsSubmitting(true);
 
     try {
-      /*
-       * Temporary ID for frontend demo.
-       *
-       * Later the backend will generate
-       * the actual inspection ID.
-       */
+  
       const inspectionId = `LM-${Date.now().toString().slice(-6)}`;
-
-      /*
-       * =====================================================
-       * MOCK MODE
-       * =====================================================
-       *
-       * Keep this active while Python backend is unavailable.
-       */
+      
       if (useMockApi) {
         const imageData = await fileToDataUrl(selectedFile);
 

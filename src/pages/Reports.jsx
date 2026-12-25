@@ -10,7 +10,6 @@ import {
   XCircle,
   ClipboardList,
 } from "lucide-react";
-
 import StatusBadge from "../components/inspection/StatusBadge";
 import inspectionData from "../mock/inspectionData";
 
